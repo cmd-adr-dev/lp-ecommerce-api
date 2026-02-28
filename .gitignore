@@ -1,3 +1,6 @@
 node_modules
 .env
 dist
+docs/
+package-lock.json
+public/uploads/
